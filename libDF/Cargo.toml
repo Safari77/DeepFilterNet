@@ -96,7 +96,7 @@ hdf5-static = ["hdf5?/static"]
 [dependencies]
 rustfft = { version = "6.1", features = ["wasm_simd"] }
 realfft = { version = "3.5", features = ["wasm_simd"] }
-itertools = "0.15"
+itertools = "0.16"
 num-complex = { version = "^0.4", features = ["serde"] }
 log = { version = "0.4", features = ["std"], optional = true }
 rand = { version = "0.9", optional = true }
